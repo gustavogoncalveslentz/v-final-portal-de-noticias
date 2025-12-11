@@ -1,6 +1,6 @@
 header {
-  padding-block: 20px;
   .primary {
+    padding-block: 20px;
     div {
       display: flex;
       align-items: center;
@@ -17,5 +17,12 @@ header {
         gap: 8px;
       }
     }
+  }
+  .secondary {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 14px;
+    border: 1px solid var(--stroke-color);
+    border-inline: none;
   }
 }
