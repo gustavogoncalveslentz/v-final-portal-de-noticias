@@ -27,3 +27,40 @@
     }
   }
 }
+
+.weekly {
+  padding-top: 80px;
+  header {
+    border-top: 1px solid var(--stroke-color);
+    padding-block: 12px 24px;
+    h2 {
+      font: var(--text-span);
+      color: var(--text-color-secondary);
+    }
+  }
+  div:nth-child(2) {
+    justify-self: end;
+    strong {
+      font: var(--text-span);
+      color: var(--text-color-secondary);
+    }
+    a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+  }
+  figure {
+    img {
+      height: 160px;
+    }
+  }
+  figure {
+    position: relative;
+    span {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+    }
+  }
+}

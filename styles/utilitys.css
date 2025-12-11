@@ -38,3 +38,11 @@
 .text-sm {
   font: var(--text-sm);
 }
+
+.text-span {
+  font: var(--text-span);
+}
+
+.grid-cols-4 {
+  grid-template-columns: repeat(4, 292px);
+}
