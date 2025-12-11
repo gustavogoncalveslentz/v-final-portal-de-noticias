@@ -19,3 +19,18 @@
   --text-span: 600 14px/145% var(--font-family);
   --text-sm: 500 14px/160% var(--font-family);
 }
+
+body {
+  background-color: var(--bg-color);
+  font: var(--text-sm);
+  color: var(--text-color-primary);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:hover {
+  color: var(--brand-color-light);
+}
