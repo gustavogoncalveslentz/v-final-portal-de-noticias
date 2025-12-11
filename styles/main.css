@@ -1,0 +1,7 @@
+main {
+  padding-top: 40px;
+  img {
+    height: 100%;
+    border-radius: 4px;
+  }
+}
