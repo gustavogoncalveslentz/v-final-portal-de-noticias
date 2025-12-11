@@ -13,3 +13,28 @@
 .gap-16 {
   gap: 16px;
 }
+
+.content-tag {
+  background-color: var(--brand-color-dark);
+  display: inline-block;
+  padding: 4px 8px;
+  text-transform: uppercase;
+  font: 400 10px/120% var(--font-family);
+  border-radius: 4px;
+}
+
+.text-2xl {
+  font: var(--h1);
+}
+
+.text-xl {
+  font: var(--h2);
+}
+
+.text-lg {
+  font: var(--h3);
+}
+
+.text-sm {
+  font: var(--text-sm);
+}

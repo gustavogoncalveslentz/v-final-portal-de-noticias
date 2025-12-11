@@ -14,5 +14,13 @@
         #020617 100%
       );
     }
+    figcaption {
+      position: absolute;
+      bottom: 0;
+      padding: 24px;
+      h2 {
+        padding-top: 8px;
+      }
+    }
   }
 }
